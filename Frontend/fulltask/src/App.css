@@ -1,0 +1,25 @@
+.login {
+  text-align: center;
+  display: block;
+}
+
+#btn {
+  margin-top: 20px;
+  margin-left: 5px;
+  padding-left: 8px;
+  padding-right: 8px;
+  font-size: 15px;
+  text-align: center;
+}
+
+#name{
+  margin-bottom: 10px;
+  width:280px;
+}
+#email{
+  margin-bottom: 10px;
+    width:280px;
+}
+#password{
+    width:280px;
+}
